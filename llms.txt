@@ -29,6 +29,7 @@ AMT Audit Group (AMT Audit Group Co., Ltd.) is an audit firm whose certified pub
 
 ## Articles
 
+- [ลูกค้าใช้ AI ทำบัญชี ผู้สอบบัญชีต้องดูอะไรบ้าง: PCAOB ออก Staff Guidance กรณีบริษัทใช้ Super Intelligence ในการจัดทำรายงานทางการเงิน](https://samnakngan-amtaudit.com/articles/pcaob-staff-guidance-client-ai-financial-reporting-tsa/): สรุป PCAOB Staff Guidance (17 ธ.ค. 2569) กรณีบริษัทลูกค้าใช้ Super Intelligence ในการจัดทำรายงานทางการเงิน ซึ่งเป็นความเห็นของเจ้าหน้าที่ ไม่ใช่มาตรฐานใหม่ พร้อมเชื่อมกับ TSA 315 TSA 330 และ TSA 500 (ความเห็น AMT)
 - [ห้ามหักสินบนเป็นรายจ่าย แปลว่าเคยหักได้หรือ? ไขข้อสงสัยร่างพระราชกฤษฎีกา ม.65 ตรี](https://samnakngan-amtaudit.com/articles/bribe-expense-not-deductible-section-65-ter-draft-decree/): ครม. อนุมัติหลักการร่าง พ.ร.ฎ. ห้ามหักสินบนเป็นรายจ่ายภาษีนิติบุคคล ม.65 ตรี ยังเป็นร่าง ยังไม่ประกาศใช้ ย้อนแย้งหรือไม่ และบริษัทควรเตรียมอะไร
 - [EY ชินนิฮงใช้ Gen AI เสริม DiCAT ตรวจเอกสารเปิดเผยข้อมูล ย่นเวลาเช็กรอบแรกเหลือไม่เกิน 1 ชั่วโมง — เป็นแถลงของสำนักงานในญี่ปุ่น ไม่ใช่มาตรฐานไทย](https://samnakngan-amtaudit.com/articles/ey-shinnihon-gen-ai-dicat-disclosure-check/): EY ชินนิฮงใช้ Gen AI เสริม DiCAT ตรวจเอกสารเปิดเผย ย่นเวลาเช็กรอบแรกเหลือไม่เกิน 1 ชั่วโมง เป็นแถลงจากญี่ปุ่น ไม่ใช่มาตรฐานไทย
 - [บริษัทขาดทุนเกินทุน ผู้สอบบัญชีพิจารณาอะไร และผู้บริหารควรเตรียมตัวอย่างไร](https://samnakngan-amtaudit.com/articles/capital-deficiency-going-concern/): ขาดทุนเกินทุนหมายถึงอะไร ผู้สอบบัญชีพิจารณาการดำเนินงานต่อเนื่องตาม TSA 570 อย่างไร และผู้บริหารควรเตรียมเอกสารใดบ้าง
